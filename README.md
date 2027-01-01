@@ -8,6 +8,14 @@
   <img src="./assets/su57-flying.svg" width="100%" alt="Animated Sukhoi Su-57 Felon flying"/>
 </div>
 
+<div align="center">
+  <details>
+    <summary></summary>
+    <br/>
+    <img src="./assets/su57-vector.svg" width="100%" alt="Animated Sukhoi Su-57 051 Vector flying"/>
+  </details>
+</div>
+
 <!-- Dynamic Typing Tagline -->
 <div align="center">
   <a href="https://git.io/typing-svg">
