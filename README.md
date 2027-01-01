@@ -6,6 +6,10 @@
 <!-- Animated Sukhoi Su-57 Felon (Transparent Background) -->
 <div align="center">
   <img src="./assets/su57-flying.svg" width="100%" alt="Animated Sukhoi Su-57 Felon flying"/>
+  <br/>
+  <a href="https://github.com/DavidRibeiroBR/DavidRibeiroBR/actions/workflows/switch-su57.yml">
+    <img src="https://img.shields.io/badge/✈️_Alternar_Su--57-3D_Realista_↔_Vetorial-1e293b?style=flat-square" alt="Alternar modelo do Su-57"/>
+  </a>
 </div>
 
 <!-- Dynamic Typing Tagline -->
