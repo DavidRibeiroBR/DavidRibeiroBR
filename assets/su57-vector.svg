@@ -75,12 +75,12 @@
     </line>
   </g>
 
-  <!-- Flying Sukhoi Su-57 "051" -->
+  <!-- Flying Sukhoi Su-57 "051" (Lead) -->
   <g id="su57-flight">
     <animateTransform
       attributeName="transform"
       type="translate"
-      values="-155,96; 140,86; 450,94; 740,80; 1055,68"
+      values="-155,74; 140,66; 450,72; 740,62; 1055,54"
       keyTimes="0; 0.25; 0.55; 0.8; 1"
       dur="4.5s"
       repeatCount="indefinite"/>
@@ -93,6 +93,8 @@
         keyTimes="0; 0.25; 0.55; 0.8; 1"
         dur="4.5s"
         repeatCount="indefinite"/>
+
+      <g id="su57-craft">
 
       <!-- Wingtip Contrails -->
       <path d="M -46,-47 Q -130,-48 -230,-44" stroke="url(#contrailGrad)" stroke-width="2" stroke-linecap="round"/>
@@ -212,6 +214,32 @@
       <circle cx="-22" cy="53" r="1.3" fill="#22c55e">
         <animate attributeName="opacity" values="1;0.2;1" dur="1.1s" repeatCount="indefinite"/>
       </circle>
+      </g>
+    </g>
+  </g>
+
+  <!-- Flying Sukhoi Su-57 "051" (Wingman, staggered continuous flow) -->
+  <g id="su57-wingman">
+    <animateTransform
+      attributeName="transform"
+      type="translate"
+      values="-155,124; 140,116; 450,122; 740,110; 1055,100"
+      keyTimes="0; 0.25; 0.55; 0.8; 1"
+      dur="4.5s"
+      begin="-2.25s"
+      repeatCount="indefinite"/>
+
+    <g transform="scale(0.84)">
+      <animateTransform
+        attributeName="transform"
+        type="rotate"
+        values="-1; -3; 2; -2; -4"
+        keyTimes="0; 0.25; 0.55; 0.8; 1"
+        dur="4.5s"
+        begin="-2.25s"
+        additive="sum"
+        repeatCount="indefinite"/>
+      <use href="#su57-craft"/>
     </g>
   </g>
 </svg>
