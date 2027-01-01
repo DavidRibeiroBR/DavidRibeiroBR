@@ -1,0 +1,46 @@
+name: Alternar Modelo Su-57
+
+on:
+  workflow_dispatch:
+    inputs:
+      modelo:
+        description: "Escolha o modelo ou deixe em 'alternar' para trocar automaticamente"
+        required: true
+        default: "alternar"
+        type: choice
+        options:
+          - alternar
+          - 3d-realista
+          - vetorial
+
+permissions:
+  contents: write
+
+jobs:
+  switch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Alternar Su-57 ativo
+        run: |
+          if [ "${{ inputs.modelo }}" = "3d-realista" ]; then
+            TARGET="assets/su57-3d.svg"
+          elif [ "${{ inputs.modelo }}" = "vetorial" ]; then
+            TARGET="assets/su57-vector.svg"
+          else
+            if cmp -s assets/su57-flying.svg assets/su57-3d.svg; then
+              TARGET="assets/su57-vector.svg"
+            else
+              TARGET="assets/su57-3d.svg"
+            fi
+          fi
+
+          cp "$TARGET" assets/su57-flying.svg
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/su57-flying.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: alternar Su-57 para $TARGET"
+            git push
+          fi
