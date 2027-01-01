@@ -16,7 +16,7 @@
 
 <div align="center">
   <details>
-    <summary>✈️ <strong>Ver também o modelo Vetorial 051</strong> <em>(prévia instantânea)</em></summary>
+    <summary>✈️✈️</summary>
     <br/>
     <img src="./assets/su57-vector.svg" width="100%" alt="Animated Sukhoi Su-57 051 Vector flying"/>
   </details>
