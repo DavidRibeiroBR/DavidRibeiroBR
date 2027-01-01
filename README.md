@@ -8,20 +8,6 @@
   <img src="./assets/su57-flying.svg" width="100%" alt="Animated Sukhoi Su-57 Felon flying"/>
 </div>
 
-<p align="center">
-  <a href="https://github.com/DavidRibeiroBR/DavidRibeiroBR/actions/workflows/switch-su57.yml">
-    <img src="https://img.shields.io/badge/Alternar_Su--57-3D_Realista_%E2%86%94_Vetorial-0284c7?style=for-the-badge&logo=githubactions&logoColor=white" alt="Alternar modelo do Su-57"/>
-  </a>
-</p>
-
-<div align="center">
-  <details>
-    <summary></summary>
-    <br/>
-    <img src="./assets/su57-vector.svg" width="100%" alt="Animated Sukhoi Su-57 051 Vector flying"/>
-  </details>
-</div>
-
 <!-- Dynamic Typing Tagline -->
 <div align="center">
   <a href="https://git.io/typing-svg">
@@ -95,3 +81,4 @@
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0284c7&height=100&section=footer" alt="Footer Banner"/>
 </div>
+
