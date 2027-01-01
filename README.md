@@ -49,18 +49,18 @@
 ### 📌 Projetos em Destaque
 
 <div align="center">
+  <a href="https://github.com/DavidRibeiroBR/geo-atlas">
+    <img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=DavidRibeiroBR&repo=geo-atlas&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="geo-atlas"/>
+  </a>
   <a href="https://github.com/DavidRibeiroBR/RevelaZunidores">
     <img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=DavidRibeiroBR&repo=RevelaZunidores&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="RevelaZunidores"/>
   </a>
+  <br/>
   <a href="https://github.com/DavidRibeiroBR/XP_Collectible_device">
     <img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=DavidRibeiroBR&repo=XP_Collectible_device&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="XP_Collectible_device"/>
   </a>
-  <br/>
   <a href="https://github.com/DavidRibeiroBR/analise-algoritmos-ordenacao">
     <img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=DavidRibeiroBR&repo=analise-algoritmos-ordenacao&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="analise-algoritmos-ordenacao"/>
-  </a>
-  <a href="https://github.com/DavidRibeiroBR/algoritmos-e-estruturas-de-dados">
-    <img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=DavidRibeiroBR&repo=algoritmos-e-estruturas-de-dados&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="algoritmos-e-estruturas-de-dados"/>
   </a>
 </div>
 
