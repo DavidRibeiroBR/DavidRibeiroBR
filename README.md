@@ -6,11 +6,13 @@
 <!-- Animated Sukhoi Su-57 Felon (Transparent Background) -->
 <div align="center">
   <img src="./assets/su57-flying.svg" width="100%" alt="Animated Sukhoi Su-57 Felon flying"/>
-  <br/>
-  <a href="https://github.com/DavidRibeiroBR/DavidRibeiroBR/actions/workflows/switch-su57.yml">
-    <img src="https://img.shields.io/badge/✈️_Alternar_Su--57-3D_Realista_↔_Vetorial-1e293b?style=flat-square" alt="Alternar modelo do Su-57"/>
-  </a>
 </div>
+
+<p align="center">
+  <a href="https://github.com/DavidRibeiroBR/DavidRibeiroBR/actions/workflows/switch-su57.yml">
+    <img src="https://img.shields.io/badge/Alternar_Su--57-3D_Realista_%E2%86%94_Vetorial-0284c7?style=for-the-badge&logo=githubactions&logoColor=white" alt="Alternar modelo do Su-57"/>
+  </a>
+</p>
 
 <!-- Dynamic Typing Tagline -->
 <div align="center">
